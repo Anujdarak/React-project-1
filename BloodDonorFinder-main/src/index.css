@@ -1,83 +1,57 @@
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f6f8;
+html, body {
+  height: 100%;
   margin: 0;
-  padding: 0;
-}
-
-.container {
-  max-width: 800px;
-  margin: auto;
-  padding: 20px;
-}
-
-.filter-bar {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
-}
-
-select,
-input {
-  padding: 8px;
-  border-radius: 5px;
-  border: 1px solid #ccc;
-}
-
-.card {
-  background: white;
-  padding: 15px;
-  border-radius: 10px;
-  margin-bottom: 15px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
-}
-
-button {
-  padding: 8px 12px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  background-color: crimson;
+  background-color: black;
   color: white;
 }
 
-button:disabled {
-  background-color: gray;
-  cursor: not-allowed;
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
 }
 
-.loading,
-.empty {
-  margin-top: 20px;
-  font-weight: bold;
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
 }
 
-/* Loading Spinner */
-.spinner-container {
-  display: flex;
-  justify-content: center;
-  margin-top: 30px;
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
 }
 
-.spinner {
-  width: 40px;
-  height: 40px;
-  border: 5px solid #ddd;
-  border-top: 5px solid crimson;
-  border-radius: 50%;
-  animation: spin 1s linear infinite;
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
 }
 
-@keyframes spin {
+/* Animation */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
   to {
     transform: rotate(360deg);
   }
 }
 
-/* Empty State */
-.empty-state {
-  text-align: center;
-  margin-top: 30px;
-  font-weight: bold;
-  color: crimson;
+/* Apply animation */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Card styling */
+.card {
+  padding: 2em;
+  background-color: #111; /* dark card */
+  border-radius: 10px;
+}
+
+/* Docs text */
+.read-the-docs {
+  color: #aaa;
 }
